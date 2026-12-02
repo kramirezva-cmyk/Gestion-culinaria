@@ -40,7 +40,7 @@
   <p><li>Interacción mínima de CRUD simulado así los usuarios podrán editar/crear o eliminar sus recetas.</li></p>
   <br>
   <h2>Estructura de archivo js:</h2>
-  <p>Se crearon 4 js cada uno enfocado a una funcionalidad independiente para el dinamismo de la página web y asignado a su html respectivo mediante la etiqueta "script" enlazando este a el archivo js.</p>
+  <p>Se crearon 4 js cada uno enfocado a una o varias funcionalidades que se requieren para el dinamismo de la página web y asignado a su html respectivo mediante la etiqueta "script" enlazando este a el archivo js.</p>
   <br>
   <p>Restricciones de proyecto:</p>
   <p>Restricciones de proyecto:</p>
