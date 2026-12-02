@@ -31,9 +31,21 @@
   <p><li>Cumplir con el estilo visual propuesto.</li></p>
   <p><li>El código debe cumplir con las funcionalidades ya antes mencionadas.</li></p>
   <br>
+  <h2>Funcionalidades implementadas:</h2>
+  <p> <li>Eventos tales como: click, submit, input/change; para detectar acciones o cambios en la página web y ejecutar el código en respuesta a ellos.</li></p>
+  <p><li>Utilización del DOM para crear/editar/eliminar elementos en apartados como las listas u otros que lo requieran.</li></p>
+  <p><li>La validación en formularios para asegurar que la información enviada sea correcta y completa, con sus respectivos mensajes para hacerle saber al usuario si fue enviado correctamente.</li></p>
+  <p><li>Interacción mínima como lo sería el login simulado para que el usuario elija si es chef experto o regular.</li></p>
+  <p><li>Interacción mínima de búsqueda por filtro para que los usuarios puedan encontrar recetas a su gusto.</li></p>
+  <p><li>Interacción mínima de CRUD simulado así los usuarios podrán editar/crear o eliminar sus recetas.</li></p>
+  <br>
+  <h2>Estructura de archivo js:</h2>
+  <p>Se crearon 4 js cada uno enfocado a una funcionalidad independiente para el dinamismo de la página web y asignado a su html respectivo mediante la etiqueta "script" enlazando este a el archivo js.</p>
+  <br>
   <p>Restricciones de proyecto:</p>
-  <p>Plazo:Semana 10</p>
-  <p>Entrega:8 de noviembre 2026</p>
+  <p>Restricciones de proyecto:</p>
+  <p>Plazo:Semana 14</p>
+  <p>Entrega:2 de diciembre 2026</p>
   <p>Encargados: Integrantes de grupo</p>
   <p>Especificaciones: Debe cumplir con los criterios de proyecto</p>
 </div>
