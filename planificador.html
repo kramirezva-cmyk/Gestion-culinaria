@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planificador semanal | Gestión Culinaria</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="Logo.png" alt="Logo de sombrero de chef color blanco">
+      <p>Gestión Culinaria</p>
+    </div>
+  </header>
+
+  <div class="pagina">
+    <nav>
+      <h2>Menú principal</h2>
+      <a href="dashboard.html">Dashboard Chef</a>
+      <a href="cargar-receta.html">Cargar receta</a>
+      <a href="validar-recetas.html">Validar recetas</a>
+      <a href="busqueda.html">Búsqueda</a>
+      <a href="planificador.html">Planificador</a>
+      <a href="index.html">Salir</a>
+
+      <div class="perfil">
+        <a href="index.html">
+          <img src="Perfil.png" alt="Icono de perfil color celeste">
+        </a>
+        <a href="index.html">Perfil</a>
+      </div>
+    </nav>
+
+    <main>
+      <section>
+        <h1>Planificador semanal</h1>
+        <p>Semana del 14 de octubre de 2026</p>
+
+        <!-- Control con evento CHANGE para editar una celda de la tabla -->
+        <div class="tarjeta">
+          <label for="select-dia">Cambiar almuerzo del Lunes:</label>
+          <select id="select-dia">
+            <option value="Arroz con pollo">Arroz con pollo</option>
+            <option value="Casado con pescado">Casado con pescado</option>
+            <option value="Olla de carne">Olla de carne</option>
+            <option value="Picadillo de papa">Picadillo de papa</option>
+          </select>
+        </div>
+
+        <div>
+          <table>
+            <tr><th>Día</th><th>Desayuno</th><th>Almuerzo</th><th>Cena</th></tr>
+            <tr><th>Lunes</th><td>Gallo pinto</td><td id="almuerzo-lunes">Arroz con pollo</td><td>Sopa de verduras</td></tr>
+            <tr><th>Martes</th><td>Gallo pinto</td><td>Arroz con pollo</td><td>Sopa de verduras</td></tr>
+            <tr><th>Miércoles</th><td>Gallo pinto</td><td>Arroz con pollo</td><td>Sopa de verduras</td></tr>
+            <tr><th>Jueves</th><td>Gallo pinto</td><td>Arroz con pollo</td><td>Sopa de verduras</td></tr>
+            <tr><th>Viernes</th><td>Gallo pinto</td><td>Arroz con pollo</td><td>Sopa de verduras</td></tr>
+            <tr><th>Sábado</th><td>Gallo pinto</td><td>Arroz con pollo</td><td>Sopa de verduras</td></tr>
+            <tr><th>Domingo</th><td>Gallo pinto</td><td>Arroz con pollo</td><td>Sopa de verduras</td></tr>
+          </table>
+        </div>
+
+        <!-- Control con evento INPUT para editar el presupuesto en tiempo real -->
+        <div style="margin-top: 1rem;">
+          <label for="input-porciones">Multiplicador de porciones:</label>
+          <input type="number" id="input-porciones" value="1" min="1" max="10">
+          <p class="numero" id="texto-presupuesto">Presupuesto total: ₡45 000</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Lista de compras</h2>
+        <div class="tarjeta">
+          <!-- Formulario con SUBMIT para crear nuevos <li> -->
+          <form id="form-compras">
+            <input type="text" id="input-ingrediente" placeholder="Nuevo ingrediente (ej. Tomates 1 kg)" required>
+            <button type="submit" class="btn">Añadir</button>
+          </form>
+
+          <ul id="lista-compras">
+            <li>Arroz (2 kg) <button type="button" class="btn-quitar">X</button></li>
+            <li>Frijoles (1 kg) <button type="button" class="btn-quitar">X</button></li>
+            <li>Pollo (3 kg) <button type="button" class="btn-quitar">X</button></li>
+            <li>Verduras mixtas <button type="button" class="btn-quitar">X</button></li>
+          </ul>
+          <a class="btn" href="busqueda.html">Buscar más recetas</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>Gestión Culinaria · Proyecto SOFT-06 · CENFOTEC</p>
+    <p>GestionCulinaria_25 · GestionCulinariacr · 8888-9663</p>
+  </footer>
+
+  <script src="eventos-DOM.js" defer></script>
+</body>
+</html>

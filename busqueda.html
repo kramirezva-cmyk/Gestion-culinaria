@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Búsqueda avanzada | Gestión Culinaria</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="Logo.png" alt="Logo de sombrero de chef color blanco">
+      <p>Gestión Culinaria</p>
+    </div>
+  </header>
+
+  <div class="pagina">
+    <nav>
+      <h2>Menú principal</h2>
+      <a href="dashboard.html">Dashboard Chef</a>
+      <a href="cargar-receta.html">Cargar receta</a>
+      <a href="validar-recetas.html">Validar recetas</a>
+      <a href="busqueda.html">Búsqueda</a>
+      <a href="planificador.html">Planificador</a>
+      <a href="index.html">Salir</a>
+
+      <div class="perfil">
+        <a href="index.html">
+          <img src="Perfil.png" alt="Icono de perfil color celeste">
+        </a>
+        <a href="index.html">Perfil</a>
+      </div>
+    </nav>
+
+    <main>
+      <section>
+        <h1>Búsqueda avanzada</h1>
+        <form id="form-busqueda" action="busqueda.html" method="get" novalidate>
+          <div class="campo">
+            <label for="ingredientes">Ingredientes disponibles</label>
+            <input type="text" id="ingredientes" name="ingredientes" placeholder="arroz, frijoles, pollo">
+          </div>
+          <div class="campo">
+            <label for="tipo">Clasificación</label>
+            <select id="tipo" name="tipo">
+              <option>Todas</option>
+              <option>Oriental</option>
+              <option>Costarricense</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="dificultad">Dificultad</label>
+            <select id="dificultad" name="dificultad">
+              <option>Todas</option>
+              <option>Fácil</option>
+              <option>Intermedia</option>
+              <option>Difícil</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="max">Presupuesto máximo por porción (₡)</label>
+            <input type="number" id="max" name="max" min="0">
+          </div>
+          <button type="submit" class="btn">Buscar</button>
+        </form>
+
+        <p id="mensaje-vacio" class="inactivo">No hay recetas que coincidan con el filtro.</p>
+      </section>
+
+      
+      <div class="barra-busqueda">
+        <label for="filtro-letra" style="display:inline;font-weight:bold;">
+          Filtrar por letra:
+        </label>
+        <input type="text" id="filtro-letra" placeholder="Ej: a, p, t…" maxlength="1">
+
+        <p class="contador" id="contador-resultados"><br> 8 recetas </p> 
+
+      </div>
+
+      <section>
+        <h2>Resultados</h2>
+        <div id="contenedor-recetas">
+
+          <div class="tarjeta receta activo">
+            <h3>Vigorón</h3>
+            <span class="etiqueta">Costarricense</span>
+            <p>Presupuesto: ₡3.500</p>
+            <p>Dificultad: Fácil </p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+          <div class="tarjeta receta activo" >
+            <h3>Arroz con pollo</h3>
+            <span class="etiqueta">Costarricense</span>
+            <p>Presupuesto: ₡5.000</p>
+            <p>Dificultad: Intermedio </p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+          <div class="tarjeta receta activo" >
+            <h3>Casados</h3>
+            <span class="etiqueta">Costarricense</span>
+            <p>Presupuesto: ₡2.000</p>
+            <p>Dificultad: Fácil </p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+          <div class="tarjeta receta activo" >
+            <h3>Chifrijo</h3>
+            <span class="etiqueta">Costarricense</span>
+            <p>Presupuesto: ₡4.000</p>
+            <p>Dificultad: Dificil </p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+          <div class="tarjeta receta activo">
+            <h3>Dango</h3>
+            <span class="etiqueta">Oriental</span>
+            <p>Presupuesto: ₡2.000</p>
+            <p>Dificultad: Fácil </p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+          <div class="tarjeta receta activo" >
+            <h3>Onigiri</h3>
+            <span class="etiqueta">Oriental</span>
+            <p>Presupuesto: ₡4.000</p>
+            <p>Dificultad: Fácil </p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+          <div class="tarjeta receta activo" >
+            <h3>Dumplings Pollo</h3>
+            <span class="etiqueta">Oriental</span>
+            <p>Presupuesto: ₡3.000</p>
+            <p>Dificultad: Intermedio </p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+          <div class="tarjeta receta activo" >
+            <h3>Takoyaki</h3>
+            <span class="etiqueta">Oriental</span>
+            <p>Presupuesto: ₡5.000</p>
+            <p>Dificultad: Dificil</p>
+            <button type="button" class="btn">Guardar</button>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <p>Gestión Culinaria · Proyecto SOFT-06 · CENFOTEC</p>
+    <p>GestionCulinaria_25 · GestionCulinariacr · 8888-9663</p>
+  </footer>
+
+  <script src="busqueda.js"></script>
+</body>
+</html>
